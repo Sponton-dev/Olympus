@@ -296,9 +296,7 @@ Pendientes para implementar:
 - consumo de pociones
 - clanes
 
-
 Historial de versiones
-
 Version 0.1
 
 Implementado:
