@@ -3,19 +3,12 @@ class Equipamiento:
     def __init__(
         self,
         nombre,
-        fuerza,
-        habilidad,
-        agilidad,
-        vitalidad,
-        inteligencia,
-        carisma
+        slot,
+        bonificaciones=None
     ):
 
         self.nombre = nombre
-
-        self.fuerza = fuerza
-        self.habilidad = habilidad
-        self.agilidad = agilidad
-        self.vitalidad = vitalidad
-        self.inteligencia = inteligencia
-        self.carisma = carisma
+        self.slot = slot
+        self.bonificaciones = (
+            bonificaciones if bonificaciones else {}
+        )

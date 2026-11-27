@@ -1,5 +1,6 @@
 from personajes.personaje import Personaje
 from datos.crear_enemigos import lobo, bandido
+from datos.crear_personaje import hercules
 from combate.combate import combatir
 
 from datos.crear_items import (
@@ -8,7 +9,7 @@ from datos.crear_items import (
     armadura_imperial
 )
 
-hercules = Personaje("Hércules")
+
 
 hercules.equipar(
     espada_hierro,
@@ -22,18 +23,23 @@ hercules.equipar(
 
 hercules.equipar(
     armadura_imperial,
-    "armadura"
+    "pechera"
 )
 
 hercules.mostrar_personaje()
-print(f"Poder: {hercules.poder_total()}")
 
 hercules.ganar_experiencia(50)
 hercules.ganar_oro(20)
 hercules.ganar_experiencia(70)
 hercules.ganar_oro(50)
-hercules.entrenar("fuerza", 4)
-hercules.entrenar("habilidad", 1)
-hercules.entrenar("carisma", 3)
-
+hercules.mostrar_stats()
+hercules.mostrar_costos_entrenamiento()
+hercules.entrenar("fuerza")
+hercules.entrenar("fuerza")
+hercules.entrenar("fuerza")
+hercules.entrenar("fuerza")
+hercules.entrenar("habilidad")
+hercules.entrenar("carisma")
+hercules.mostrar_stats()
+hercules.mostrar_costos_entrenamiento()
 combatir(hercules, bandido)
